@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T16:33:52+05:30",
+  "title": "Design System: VOID//WALLS",
+  "extensions": {
+    "colorMeta": {
+      "china-marker": {
+        "role": "primary",
+        "displayName": "China-Marker Vermilion",
+        "canonical": "oklch(62.0% 0.2068 30.7)",
+        "tonalRamp": [
+          "oklch(15% 0.0724 30.7)",
+          "oklch(26% 0.1238 30.7)",
+          "oklch(38% 0.1696 30.7)",
+          "oklch(50% 0.2009 30.7)",
+          "oklch(62% 0.197 30.7)",
+          "oklch(74% 0.1628 30.7)",
+          "oklch(85% 0.1195 30.7)",
+          "oklch(95% 0.0724 30.7)"
+        ]
+      },
+      "china-marker-hover": {
+        "role": "primary",
+        "displayName": "China-Marker Hover",
+        "canonical": "oklch(65.5% 0.1994 30.3)",
+        "tonalRamp": [
+          "oklch(15% 0.0698 30.3)",
+          "oklch(26% 0.1194 30.3)",
+          "oklch(38% 0.1635 30.3)",
+          "oklch(50% 0.1937 30.3)",
+          "oklch(62% 0.1899 30.3)",
+          "oklch(74% 0.157 30.3)",
+          "oklch(85% 0.1152 30.3)",
+          "oklch(95% 0.0698 30.3)"
+        ]
+      },
+      "table-ground": {
+        "role": "neutral",
+        "displayName": "Darkroom Table Ground",
+        "canonical": "oklch(15.9% 0.0021 106.6)",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.6)",
+          "oklch(26% 0.0012 106.6)",
+          "oklch(38% 0.0017 106.6)",
+          "oklch(50% 0.002 106.6)",
+          "oklch(62% 0.002 106.6)",
+          "oklch(74% 0.0016 106.6)",
+          "oklch(85% 0.0012 106.6)",
+          "oklch(95% 0.0007 106.6)"
+        ]
+      },
+      "tray-recessed": {
+        "role": "neutral",
+        "displayName": "Recessed Proof Strip",
+        "canonical": "oklch(18.1% 0.0040 106.8)",
+        "tonalRamp": [
+          "oklch(15% 0.0014 106.8)",
+          "oklch(26% 0.0024 106.8)",
+          "oklch(38% 0.0033 106.8)",
+          "oklch(50% 0.0039 106.8)",
+          "oklch(62% 0.0038 106.8)",
+          "oklch(74% 0.0031 106.8)",
+          "oklch(85% 0.0023 106.8)",
+          "oklch(95% 0.0014 106.8)"
+        ]
+      },
+      "tray-inactive": {
+        "role": "neutral",
+        "displayName": "Inactive Track Tray",
+        "canonical": "oklch(19.0% 0.0040 106.8)",
+        "tonalRamp": [
+          "oklch(15% 0.0014 106.8)",
+          "oklch(26% 0.0024 106.8)",
+          "oklch(38% 0.0032 106.8)",
+          "oklch(50% 0.0038 106.8)",
+          "oklch(62% 0.0038 106.8)",
+          "oklch(74% 0.0031 106.8)",
+          "oklch(85% 0.0023 106.8)",
+          "oklch(95% 0.0014 106.8)"
+        ]
+      },
+      "tray-elevated": {
+        "role": "neutral",
+        "displayName": "Elevated Light Tray",
+        "canonical": "oklch(19.5% 0.0039 106.8)",
+        "tonalRamp": [
+          "oklch(15% 0.0014 106.8)",
+          "oklch(26% 0.0024 106.8)",
+          "oklch(38% 0.0032 106.8)",
+          "oklch(50% 0.0038 106.8)",
+          "oklch(62% 0.0037 106.8)",
+          "oklch(74% 0.0031 106.8)",
+          "oklch(85% 0.0023 106.8)",
+          "oklch(95% 0.0014 106.8)"
+        ]
+      },
+      "tray-active": {
+        "role": "neutral",
+        "displayName": "Locked Registration Tray",
+        "canonical": "oklch(21.8% 0.0059 91.6)",
+        "tonalRamp": [
+          "oklch(15% 0.0021 91.6)",
+          "oklch(26% 0.0036 91.6)",
+          "oklch(38% 0.0049 91.6)",
+          "oklch(50% 0.0058 91.6)",
+          "oklch(62% 0.0057 91.6)",
+          "oklch(74% 0.0047 91.6)",
+          "oklch(85% 0.0034 91.6)",
+          "oklch(95% 0.0021 91.6)"
+        ]
+      },
+      "paper-ink": {
+        "role": "neutral",
+        "displayName": "Archival Contact Paper",
+        "canonical": "oklch(93.2% 0.0132 82.4)",
+        "tonalRamp": [
+          "oklch(15% 0.0046 82.4)",
+          "oklch(26% 0.0079 82.4)",
+          "oklch(38% 0.0108 82.4)",
+          "oklch(50% 0.0128 82.4)",
+          "oklch(62% 0.0126 82.4)",
+          "oklch(74% 0.0104 82.4)",
+          "oklch(85% 0.0076 82.4)",
+          "oklch(95% 0.0046 82.4)"
+        ]
+      },
+      "silver-copy": {
+        "role": "neutral",
+        "displayName": "Silver Lead Copy",
+        "canonical": "oklch(76.6% 0.0198 83.1)",
+        "tonalRamp": [
+          "oklch(15% 0.0069 83.1)",
+          "oklch(26% 0.0119 83.1)",
+          "oklch(38% 0.0163 83.1)",
+          "oklch(50% 0.0193 83.1)",
+          "oklch(62% 0.0189 83.1)",
+          "oklch(74% 0.0156 83.1)",
+          "oklch(85% 0.0115 83.1)",
+          "oklch(95% 0.0069 83.1)"
+        ]
+      },
+      "silver-muted": {
+        "role": "neutral",
+        "displayName": "Muted Silver Caption",
+        "canonical": "oklch(69.5% 0.0190 81.3)",
+        "tonalRamp": [
+          "oklch(15% 0.0067 81.3)",
+          "oklch(26% 0.0114 81.3)",
+          "oklch(38% 0.0156 81.3)",
+          "oklch(50% 0.0185 81.3)",
+          "oklch(62% 0.0181 81.3)",
+          "oklch(74% 0.015 81.3)",
+          "oklch(85% 0.011 81.3)",
+          "oklch(95% 0.0067 81.3)"
+        ]
+      },
+      "proof-dash-hover": {
+        "role": "neutral",
+        "displayName": "Hover Proof Tick",
+        "canonical": "oklch(56.1% 0.0168 80.7)",
+        "tonalRamp": [
+          "oklch(15% 0.0059 80.7)",
+          "oklch(26% 0.0101 80.7)",
+          "oklch(38% 0.0138 80.7)",
+          "oklch(50% 0.0163 80.7)",
+          "oklch(62% 0.016 80.7)",
+          "oklch(74% 0.0132 80.7)",
+          "oklch(85% 0.0097 80.7)",
+          "oklch(95% 0.0059 80.7)"
+        ]
+      },
+      "proof-dash": {
+        "role": "neutral",
+        "displayName": "Dashed Proof Cut",
+        "canonical": "oklch(33.5% 0.0103 73.6)",
+        "tonalRamp": [
+          "oklch(15% 0.0036 73.6)",
+          "oklch(26% 0.0062 73.6)",
+          "oklch(38% 0.0084 73.6)",
+          "oklch(50% 0.01 73.6)",
+          "oklch(62% 0.0098 73.6)",
+          "oklch(74% 0.0081 73.6)",
+          "oklch(85% 0.0059 73.6)",
+          "oklch(95% 0.0036 73.6)"
+        ]
+      },
+      "proof-hairline": {
+        "role": "neutral",
+        "displayName": "Table Hairline Rule",
+        "canonical": "oklch(26.1% 0.0079 84.6)",
+        "tonalRamp": [
+          "oklch(15% 0.0028 84.6)",
+          "oklch(26% 0.0047 84.6)",
+          "oklch(38% 0.0065 84.6)",
+          "oklch(50% 0.0077 84.6)",
+          "oklch(62% 0.0075 84.6)",
+          "oklch(74% 0.0062 84.6)",
+          "oklch(85% 0.0046 84.6)",
+          "oklch(95% 0.0028 84.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Uppercase compressed hero thesis headlines constrained to ~14ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase section headings anchoring major darkroom bands."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Platform track titles, focused plate headings, and header wordmark."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Editorial descriptions and capability lists capped at 40ch-54ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tabular monospace frame IDs, resolutions, release tags, and uppercase control labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "crop-mask-win32",
+        "value": "0 0 0 999px rgba(13, 13, 12, 0.52)",
+        "purpose": "Dims proof plate edges outside the active 16:9 widescreen registration frame."
+      },
+      {
+        "name": "crop-mask-oled",
+        "value": "0 0 0 999px rgba(13, 13, 12, 0.62)",
+        "purpose": "Dims proof plate edges outside the narrow 9:19.5 portrait OLED registration frame."
+      },
+      {
+        "name": "loupe-lens",
+        "value": "0 8px 24px rgba(0, 0, 0, 0.7)",
+        "purpose": "Separates the floating 80px circular optical loupe from the proof plate underneath."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-snap",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Snappy border and surface state transitions across buttons, tabs, and filter chips."
+      },
+      {
+        "name": "loupe-glide",
+        "value": "left 150ms ease-out, top 150ms ease-out",
+        "purpose": "Responsive optical loupe tracking across the lit proof plate."
+      },
+      {
+        "name": "plate-scale",
+        "value": "transform 300ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Subtle 1.01x plate lock expansion when selected on the contact sheet."
+      },
+      {
+        "name": "marquee-drift",
+        "value": "marqueeDrift 42s linear infinite",
+        "purpose": "Opt-in continuous horizontal reel pan across duplicated proof-strip plates."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "container-max", "value": "1380px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast china-marker vermilion primary launch or download trigger.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#launch\"><svg class=\"ds-btn-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg>LAUNCH WEB APP</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background-color: var(--china-marker, #e8412c); color: var(--table-ground, #0d0d0c); font-family: var(--font-sans, Manrope, system-ui, sans-serif); font-size: 0.875rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 14px 24px; border: none; border-radius: 0px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-primary:hover { background-color: #f2523e; } .ds-btn-primary:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-btn-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Outlined Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Archival paper-bordered CTA that inverts on hover for sibling platform tracks and full-catalog links.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#download\"><svg class=\"ds-btn-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg>DOWNLOAD WINDOWS .EXE</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background-color: transparent; color: var(--paper-ink, #ede8df); font-family: var(--font-sans, Manrope, system-ui, sans-serif); font-size: 0.875rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 12px 20px; border: 1px solid var(--paper-ink, #ede8df); border-radius: 0px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-secondary:hover { background-color: var(--paper-ink, #ede8df); color: var(--table-ground, #0d0d0c); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-btn-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Platform Selector Tab",
+      "kind": "button",
+      "refersTo": "platform-tab-active",
+      "description": "Solid-vs-dashed platform track tab displaying OS-match status dot, icon, and tabular aspect badge.",
+      "html": "<div class=\"ds-tab-row\"><button type=\"button\" class=\"ds-tab ds-tab-active\" aria-selected=\"true\"><div class=\"ds-tab-top\"><span class=\"ds-tab-title\">WINDOWS</span><span class=\"ds-tab-icons\"><span class=\"ds-tab-dot\" title=\"Detected current platform\"></span><svg class=\"ds-tab-svg-active\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"21\" y2=\"21\"/><line x1=\"12\" x2=\"12\" y1=\"17\" y2=\"21\"/></svg></span></div><span class=\"ds-tab-badge\">16:9 // WIN32</span></button><button type=\"button\" class=\"ds-tab\" aria-selected=\"false\"><div class=\"ds-tab-top\"><span class=\"ds-tab-title\">WEB</span><span class=\"ds-tab-icons\"><svg class=\"ds-tab-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span></div><span class=\"ds-tab-badge\">GRID // WEBP</span></button></div>",
+      "css": ".ds-tab-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 420px; } .ds-tab { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; padding: 14px; text-align: left; border-radius: 0px; border: 1px dashed var(--proof-dash, #3a3631); background-color: #141412; color: var(--silver-muted, #a39c90); cursor: pointer; transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-tab:hover { border-color: #7a746a; } .ds-tab:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-tab-active { border: 2px solid var(--paper-ink, #ede8df); background-color: var(--tray-active, #1b1a17); color: var(--paper-ink, #ede8df); } .ds-tab-active:hover { border-color: var(--paper-ink, #ede8df); } .ds-tab-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; } .ds-tab-title { font-family: var(--font-display, 'Barlow Condensed', sans-serif); font-size: 1.25rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--paper-ink, #ede8df); } .ds-tab-icons { display: inline-flex; align-items: center; gap: 4px; } .ds-tab-dot { width: 6px; height: 6px; border-radius: 9999px; background-color: var(--china-marker, #e8412c); } .ds-tab-svg { width: 16px; height: 16px; color: var(--silver-muted, #a39c90); } .ds-tab-svg-active { width: 16px; height: 16px; color: var(--china-marker, #e8412c); } .ds-tab-badge { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 11px; color: var(--silver-muted, #a39c90); white-space: nowrap; }"
+    },
+    {
+      "name": "Category Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip-active",
+      "description": "Zero-radius gallery filter chip shifting between dashed unlit and solid registered archival frames.",
+      "html": "<div class=\"ds-chip-group\"><button type=\"button\" class=\"ds-chip ds-chip-active\">ALL</button><button type=\"button\" class=\"ds-chip\">CYBERPUNK</button><button type=\"button\" class=\"ds-chip\">TOKYO NIGHT</button></div>",
+      "css": ".ds-chip-group { display: flex; flex-wrap: wrap; gap: 6px; } .ds-chip { padding: 6px 12px; border-radius: 0px; border: 1px dashed var(--proof-dash, #3a3631); background-color: transparent; color: var(--silver-muted, #a39c90); font-family: var(--font-sans, Manrope, system-ui, sans-serif); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-chip:hover { border-color: #7a746a; color: var(--paper-ink, #ede8df); } .ds-chip:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-chip-active { border: 1px solid var(--paper-ink, #ede8df); background-color: var(--tray-active, #1b1a17); color: var(--paper-ink, #ede8df); } .ds-chip-active:hover { border-color: var(--paper-ink, #ede8df); }"
+    },
+    {
+      "name": "Contact-Strip Header Nav",
+      "kind": "nav",
+      "refersTo": "button-secondary",
+      "description": "Hairline-anchored top strip pairing the VOID//WALLS wordmark with uppercase platform links.",
+      "html": "<header class=\"ds-header\"><a href=\"#\" class=\"ds-wordmark\">VOID//WALLS<span class=\"ds-wordmark-jp\">虚無</span></a><nav class=\"ds-nav\" aria-label=\"Primary navigation\"><a href=\"#engines\" class=\"ds-nav-link\">PLATFORMS</a><a href=\"#archive\" class=\"ds-nav-link\">PROOF STRIP</a><a href=\"#web\" class=\"ds-nav-link ds-nav-link-accent\">WEB APP<svg class=\"ds-nav-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a><a href=\"#releases\" class=\"ds-nav-link\">RELEASES</a></nav></header>",
+      "css": ".ds-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; border-bottom: 1px solid var(--proof-hairline, #262420); padding: 24px 0; background-color: var(--table-ground, #0d0d0c); } .ds-wordmark { font-family: var(--font-display, 'Barlow Condensed', sans-serif); font-size: 1.75rem; font-weight: 700; letter-spacing: 0.04em; color: var(--paper-ink, #ede8df); text-decoration: none; } .ds-wordmark-jp { margin-left: 6px; color: var(--china-marker, #e8412c); } .ds-nav { display: flex; align-items: center; gap: 24px; } .ds-nav-link { font-family: var(--font-sans, Manrope, system-ui, sans-serif); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--silver-muted, #a39c90); text-decoration: none; transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-nav-link:hover { color: var(--paper-ink, #ede8df); } .ds-nav-link:focus-visible, .ds-wordmark:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-nav-link-accent { display: inline-flex; align-items: center; gap: 4px; border-bottom: 2px solid var(--china-marker, #e8412c); padding-bottom: 2px; color: var(--paper-ink, #ede8df); } .ds-nav-link-accent:hover { color: var(--china-marker, #e8412c); } .ds-nav-icon { width: 14px; height: 14px; }"
+    },
+    {
+      "name": "Darkroom Proof Plate",
+      "kind": "card",
+      "refersTo": "card-plate",
+      "description": "Signature full-bleed contact-sheet proof plate with vermilion registration stroke, optical loupe crosshair, and floating corner tag.",
+      "html": "<div class=\"ds-plate\" role=\"button\" tabindex=\"0\" aria-pressed=\"true\"><div class=\"ds-plate-surface\"></div><div class=\"ds-loupe\" aria-hidden=\"true\"><span class=\"ds-loupe-v\"></span><span class=\"ds-loupe-h\"></span></div><div class=\"ds-plate-tag\"><span class=\"ds-plate-code\">259A · CYBERPUNK</span><svg class=\"ds-plate-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"15 3 21 3 21 9\"/><polyline points=\"9 21 3 21 3 15\"/><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"/><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"/></svg></div></div>",
+      "css": ".ds-plate { position: relative; width: 280px; aspect-ratio: 4 / 3; overflow: hidden; border: 2px solid var(--china-marker, #e8412c); border-radius: 0px; background-color: var(--tray-elevated, #151513); cursor: pointer; transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-plate:focus-visible { outline: 2px solid var(--china-marker, #e8412c); outline-offset: 3px; } .ds-plate-surface { width: 100%; height: 100%; background: linear-gradient(135deg, #1b1a17 0%, #0d0d0c 55%, #262420 100%); } .ds-loupe { position: absolute; left: 68%; top: 44%; width: 80px; height: 80px; transform: translate(-50%, -50%); border-radius: 9999px; border: 2px solid var(--china-marker, #e8412c); background-color: var(--table-ground, #0d0d0c); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7); pointer-events: none; } .ds-loupe-v { position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; transform: translate(-50%, -50%); background-color: rgba(232, 65, 44, 0.85); } .ds-loupe-h { position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; transform: translate(-50%, -50%); background-color: rgba(232, 65, 44, 0.85); } .ds-plate-tag { position: absolute; left: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; background-color: rgba(13, 13, 12, 0.9); pointer-events: none; } .ds-plate-code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-ink, #ede8df); } .ds-plate-icon { width: 12px; height: 12px; color: var(--china-marker, #e8412c); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Darkroom Contact Sheet",
+    "overview": "VOID//WALLS treats the browser viewport as a matte black darkroom proof table (#0D0D0C) laid with raw silver-gelatin contact prints (#EDE8DF). Artwork never sits inside rounded SaaS cards, soft drop-shadow stacks, or neon gradient halos; instead, full-bleed proof plates lock onto the tabletop through sharp zero-radius geometry and deliberate registration borders.\n\nState and selection behave like physical proofing marks on film. Unselected plates, inactive filters, and sibling options recede behind dashed grease-pencil lines (#3A3631), while the active selection locks into solid archival paper (#EDE8DF) or china-marker vermilion (#E8412C) strokes. Condensed uppercase display type sets an industrial editorial tempo, leaving maximum luminance headroom for dark OLED imagery.",
+    "keyCharacteristics": [
+      "Matte darkroom charcoal tabletop (#0D0D0C) with tight stepped tray luminance (#121210 to #1B1A17) rather than ambient shadows",
+      "China-marker vermilion (#E8412C) strictly rationed for active frame registration, optical loupe crosshairs, and primary launch actions",
+      "Solid-vs-dashed border grammar distinguishing locked selections (#EDE8DF / #E8412C solid) from unlit siblings (#3A3631 dashed)",
+      "Compressed uppercase grotesk headlines (Barlow Condensed) paired with crisp neutral body copy (Manrope) and tabular monospace frame data (JetBrains Mono)",
+      "Sharp rectilinear zero-radius cuts (0px) everywhere except optical loupe lenses and OS-status micro-dots (9999px)"
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "China-marker vermilion (#E8412C) is the sole chromatic accent and stays below 10% of surface area, appearing only on active registration marks, loupe optics, and primary actions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Solid-vs-Dashed Registration Rule",
+        "body": "Unselected interactive frames carry dashed borders (1px dashed #3A3631); locking or activating a selection snaps the stroke to solid archival paper (#EDE8DF) or vermilion (#E8412C).",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Frame Ledger Rule",
+        "body": "Every numeric frame ID, resolution, aspect ratio, and release byte size uses JetBrains Mono with tabular-nums so metadata aligns cleanly across switching states.",
+        "section": "typography"
+      },
+      {
+        "name": "The Compressed Display Authority Rule",
+        "body": "Display and headline levels always render uppercase in Barlow Condensed (700) with negative letter spacing (-0.02em to -0.025em) and tight leading (0.88–1.0) to preserve vertical fold density.",
+        "section": "typography"
+      },
+      {
+        "name": "The Full-Bleed Contact Table Rule",
+        "body": "Artwork fills its rectilinear proof plate edge-to-edge (object-cover) without inner card padding, floating only minimal #0D0D0C/90% corner tags so photographic contrast remains unobstructed.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Cards, rows, buttons, and tabs never cast ambient drop shadows; box shadows appear exclusively as darkroom optical masks (rgba(13, 13, 12, 0.52)–0.62) or directly under the floating inspection loupe lens.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep all containers, buttons, tabs, chips, and proof plates at 0px border radius, reserving 9999px solely for the 80px optical loupe ring and 6px OS-match dot.",
+      "Do distinguish active/locked selections from inactive siblings using the solid (#EDE8DF or #E8412C) versus dashed (1px dashed #3A3631) border contract.",
+      "Do preserve tabular-nums (JetBrains Mono) on every frame code, resolution, aspect ratio, and release file size.",
+      "Do honor prefers-reduced-motion: reduce by disabling smooth scroll, stopping the 42s filmstrip marquee animation, and clamping transition durations to 0.01ms.",
+      "Do maintain a visible 2px solid #E8412C focus ring (outline-offset: 3px) across every interactive tab, plate, button, chip, and link."
+    ],
+    "donts": [
+      "Don't add rounded corners (4px, 8px, 12px, or pill chips) to buttons, cards, or proof plates.",
+      "Don't apply ambient drop shadows, glassmorphism blur, or SaaS gradient backgrounds to darkroom surfaces or cards.",
+      "Don't introduce secondary or tertiary brand accent colors alongside #E8412C; keep #E8412C strictly below 10% of any viewport.",
+      "Don't wrap proof plate artwork inside padded card frames that break edge-to-edge bleed.",
+      "Don't run continuous reel drift automatically on load; keep the marquee paused until explicitly toggled by the visitor."
+    ]
+  }
+}
