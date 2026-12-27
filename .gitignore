@@ -1,6 +1,7 @@
 node_modules
 dist
 .vercel
+.env*
 .DS_Store
 *.local
 
@@ -9,6 +10,3 @@ dist
 .impeccable/mocks/
 .impeccable/review/
 .impeccable/config.local.json
-
-.vercel
-.env*
