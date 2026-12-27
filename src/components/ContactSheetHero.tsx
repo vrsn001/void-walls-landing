@@ -35,14 +35,14 @@ export function ContactSheetHero({
     <div className="flex h-full flex-col justify-between gap-3">
       {/* Aspect Calibration Strip above Proof Sheet */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#262420] pb-2.5">
-        <div className="font-data text-[11px] uppercase tracking-[0.12em] text-[#A39C90]">
+        <div className="font-data text-xs uppercase tracking-[0.1em] text-[#A39C90]">
           FRAME {activePlate.frame} <span className="text-[#5C574E]">/</span> {activePlate.resolution}
         </div>
         <div className="flex items-center gap-1.5" role="group" aria-label="Preview crop frame">
           <button
             type="button"
             onClick={() => onSelectPlatform('web')}
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.06em] transition-colors ${
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.06em] transition-colors ${
               activePlatform === 'web'
                 ? 'border border-[#EDE8DF] bg-[#1B1A17] text-[#EDE8DF]'
                 : 'border border-dashed border-[#3A3631] text-[#A39C90] hover:border-[#7A746A] hover:text-[#EDE8DF]'
@@ -54,7 +54,7 @@ export function ContactSheetHero({
           <button
             type="button"
             onClick={() => onSelectPlatform('windows')}
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.06em] transition-colors ${
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.06em] transition-colors ${
               activePlatform === 'windows'
                 ? 'border border-[#E8412C] bg-[#1B1A17] text-[#EDE8DF]'
                 : 'border border-dashed border-[#3A3631] text-[#A39C90] hover:border-[#7A746A] hover:text-[#EDE8DF]'
@@ -66,7 +66,7 @@ export function ContactSheetHero({
           <button
             type="button"
             onClick={() => onSelectPlatform('android')}
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.06em] transition-colors ${
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.06em] transition-colors ${
               activePlatform === 'android'
                 ? 'border border-[#E8412C] bg-[#1B1A17] text-[#EDE8DF]'
                 : 'border border-dashed border-[#3A3631] text-[#A39C90] hover:border-[#7A746A] hover:text-[#EDE8DF]'
@@ -125,7 +125,7 @@ export function ContactSheetHero({
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-x-2.5 top-1/2 -translate-y-1/2 aspect-video border-2 border-[#EDE8DF] shadow-[0_0_0_999px_rgba(13,13,12,0.52)]"
                 >
-                  <span className="font-data absolute left-1.5 top-1.5 bg-[#0D0D0C]/90 px-1.5 py-0.5 text-[10px] tracking-[0.08em] text-[#EDE8DF]">
+                  <span className="font-data absolute left-1.5 top-1.5 bg-[#0D0D0C]/90 px-1.5 py-0.5 text-xs tracking-[0.04em] text-[#EDE8DF]">
                     16:9 WIN32 FILL
                   </span>
                 </div>
@@ -136,7 +136,7 @@ export function ContactSheetHero({
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-y-2 left-1/2 -translate-x-1/2 aspect-[9/19.5] border-2 border-[#EDE8DF] shadow-[0_0_0_999px_rgba(13,13,12,0.62)]"
                 >
-                  <span className="font-data absolute left-1/2 top-1.5 -translate-x-1/2 whitespace-nowrap bg-[#0D0D0C]/95 px-1.5 py-0.5 text-[9px] tracking-[0.08em] text-[#EDE8DF]">
+                  <span className="font-data absolute left-1/2 top-1.5 -translate-x-1/2 whitespace-nowrap bg-[#0D0D0C]/95 px-1.5 py-0.5 text-xs tracking-[0.02em] text-[#EDE8DF]">
                     9:19.5 OLED
                   </span>
                 </div>
@@ -162,8 +162,8 @@ export function ContactSheetHero({
               )}
 
               {/* Compact floating corner frame tag so artwork bleeds cleanly to plate edges */}
-              <div className="pointer-events-none absolute bottom-2 left-2 inline-flex items-center gap-1.5 bg-[#0D0D0C]/90 px-2 py-1">
-                <span className="font-data text-[10px] uppercase tracking-[0.1em] text-[#EDE8DF]">
+              <div className="pointer-events-none absolute bottom-1.5 left-1.5 inline-flex items-center gap-1.5 bg-[#0D0D0C]/90 px-1.5 py-0.5 sm:bottom-2 sm:left-2 sm:px-2 sm:py-1">
+                <span className="font-data whitespace-nowrap text-xs uppercase tracking-[0.04em] text-[#EDE8DF] sm:tracking-[0.06em]">
                   {plate.frame} · {plate.category}
                 </span>
                 {isLit && (
@@ -180,7 +180,7 @@ export function ContactSheetHero({
         <span>
           Active plate: <strong className="font-semibold text-[#EDE8DF]">{activePlate.title}</strong>
         </span>
-        <span className="font-data text-[11px] uppercase tracking-[0.08em]">
+        <span className="font-data text-xs uppercase tracking-[0.06em]">
           {activePlatform === 'web' && 'FULL CATALOG STREAM'}
           {activePlatform === 'windows' && 'CTRL+ALT+W HOTKEY READY'}
           {activePlatform === 'android' && 'TRUE-BLACK OLED CRUSHER'}

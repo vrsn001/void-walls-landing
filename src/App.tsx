@@ -84,7 +84,7 @@ export function App() {
         <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-[#262420] py-4 sm:py-6">
           <a
             href="#"
-            className="font-display text-2xl font-bold tracking-[0.04em] text-[#EDE8DF] no-underline sm:text-[28px]"
+            className="font-display text-2xl font-bold tracking-[0.04em] text-[#EDE8DF] no-underline sm:text-3xl"
           >
             VOID//WALLS<span className="ml-1.5 text-[#E8412C]">虚無</span>
           </a>
@@ -136,7 +136,7 @@ export function App() {
                 ZERO BLOAT.
               </h1>
 
-              <p className="mt-3.5 max-w-[50ch] text-[15px] leading-relaxed text-[#B9B2A5] sm:mt-5 sm:text-lg">
+              <p className="mt-3.5 max-w-[50ch] text-base leading-relaxed text-[#B9B2A5] sm:mt-5 sm:text-lg">
                 3,245+ dark OLED and desktop wallpapers stored in one curated archive. Launch the
                 live browser catalog on <span className="text-[#EDE8DF]">voidwalls.vercel.app</span>{' '}
                 or grab the native Windows and Android installers built specifically for your
@@ -186,7 +186,7 @@ export function App() {
                           />
                         </span>
                       </div>
-                      <span className="font-data whitespace-nowrap text-[10px] text-[#A39C90] sm:text-[11px]">
+                      <span className="font-data whitespace-nowrap text-xs tracking-[-0.03em] text-[#A39C90] sm:tracking-normal">
                         {spec.aspectBadge}
                       </span>
                     </button>
@@ -277,7 +277,7 @@ export function App() {
               <div className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-[#EDE8DF]">
                 VOID//WALLS <span className="text-[#E8412C]">虚無</span>
               </div>
-              <p className="font-data mt-1 text-xs uppercase tracking-[0.08em] text-[#A39C90]">
+              <p className="font-data mt-1 text-balance text-xs uppercase tracking-[0.08em] text-[#A39C90] sm:whitespace-nowrap">
                 {releaseInfo.tagName
                   ? `LATEST RELEASE ${releaseInfo.tagName}${releaseInfo.publishedDate ? ` · ${releaseInfo.publishedDate}` : ''}`
                   : 'ARCHIVE: vrsn001/void-walls'}

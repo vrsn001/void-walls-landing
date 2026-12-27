@@ -118,7 +118,7 @@ export function EngineLedger({
                     <h3 className="font-display text-3xl font-bold uppercase tracking-[0.01em] text-[#EDE8DF]">
                       {spec.name}
                     </h3>
-                    <div className="font-data text-[11px] uppercase tracking-[0.08em] text-[#A39C90]">
+                    <div className="font-data text-xs uppercase tracking-[0.06em] text-[#A39C90]">
                       {spec.architecture}
                       {isDetected ? ' · YOUR OS' : ''}
                     </div>
@@ -144,7 +144,7 @@ export function EngineLedger({
 
               {/* Right launch / download control */}
               <div className="flex flex-col items-start gap-3 lg:col-span-3 lg:items-end">
-                <span className="font-data text-[11px] uppercase tracking-[0.08em] text-[#A39C90]">
+                <span className="font-data text-xs uppercase tracking-[0.06em] text-[#A39C90]">
                   {row.badgeText}
                 </span>
 
@@ -155,7 +155,7 @@ export function EngineLedger({
                       <button
                         type="button"
                         onClick={() => onChangeWindowsVariant('installer')}
-                        className={`px-2.5 py-1 font-data text-[11px] uppercase tracking-[0.06em] ${
+                        className={`px-2.5 py-1 font-data text-xs uppercase tracking-[0.05em] ${
                           windowsVariant === 'installer'
                             ? 'border border-[#EDE8DF] bg-[#1B1A17] text-[#EDE8DF]'
                             : 'border border-dashed border-[#3A3631] text-[#A39C90] hover:text-[#EDE8DF]'
@@ -166,7 +166,7 @@ export function EngineLedger({
                       <button
                         type="button"
                         onClick={() => onChangeWindowsVariant('portable')}
-                        className={`px-2.5 py-1 font-data text-[11px] uppercase tracking-[0.06em] ${
+                        className={`px-2.5 py-1 font-data text-xs uppercase tracking-[0.05em] ${
                           windowsVariant === 'portable'
                             ? 'border border-[#EDE8DF] bg-[#1B1A17] text-[#EDE8DF]'
                             : 'border border-dashed border-[#3A3631] text-[#A39C90] hover:text-[#EDE8DF]'

@@ -106,7 +106,7 @@ export function FilmstripGallery() {
                     />
                   </div>
                   <div className="flex flex-col gap-0.5 bg-[#0D0D0C] px-3.5 py-2.5">
-                    <div className="flex items-center justify-between font-data text-[10px] uppercase tracking-[0.08em] text-[#A39C90]">
+                    <div className="flex items-center justify-between font-data text-xs uppercase tracking-[0.05em] text-[#A39C90]">
                       <span>FRAME {plate.frame}</span>
                       <span>{plate.category}</span>
                     </div>
@@ -141,7 +141,7 @@ export function FilmstripGallery() {
                   />
                 </div>
                 <div className="flex flex-col gap-0.5 bg-[#0D0D0C] px-3.5 py-2.5">
-                  <div className="flex items-center justify-between font-data text-[10px] uppercase tracking-[0.08em] text-[#A39C90]">
+                  <div className="flex items-center justify-between font-data text-xs uppercase tracking-[0.05em] text-[#A39C90]">
                     <span>FRAME {plate.frame}</span>
                     <span>{plate.resolution}</span>
                   </div>
